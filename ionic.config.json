@@ -1,0 +1,7 @@
+{
+  "name": "MyProyecto2App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
